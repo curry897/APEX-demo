@@ -1,0 +1,137 @@
+{
+  "canary": null,
+  "channel_status_by_type": {
+    "apidoc": {
+      "未运行": 1
+    },
+    "app": {
+      "有数据": 1,
+      "未运行": 3
+    },
+    "blog": {
+      "未运行": 11
+    },
+    "ci_logs": {
+      "未运行": 3
+    },
+    "code_hosting": {
+      "未运行": 22
+    },
+    "dataset": {
+      "未运行": 5
+    },
+    "extension": {
+      "未运行": 6
+    },
+    "forum": {
+      "未运行": 14
+    },
+    "iac": {
+      "未运行": 5
+    },
+    "image": {
+      "未运行": 2
+    },
+    "mailing": {
+      "未运行": 4
+    },
+    "miniapp": {
+      "有数据": 6
+    },
+    "package": {
+      "未运行": 15
+    },
+    "paste": {
+      "未运行": 5
+    },
+    "qa": {
+      "未运行": 20
+    },
+    "search": {
+      "未运行": 8
+    },
+    "social": {
+      "未运行": 6
+    },
+    "wiki": {
+      "未运行": 7
+    }
+  },
+  "claimed": {
+    "channels": 144,
+    "kinds": 18,
+    "rules": 217
+  },
+  "delay": {
+    "backfill_n": 0,
+    "live": {
+      "max": null,
+      "min": null,
+      "n": 0,
+      "p50": null,
+      "p90": null,
+      "p95": null,
+      "within": {
+        "≤ 1 分钟": 0,
+        "≤ 1 小时": 0,
+        "≤ 15 分钟": 0,
+        "≤ 24 小时": 0,
+        "≤ 5 分钟": 0
+      }
+    },
+    "live_high": {
+      "max": null,
+      "min": null,
+      "n": 0,
+      "p50": null,
+      "p90": null,
+      "p95": null,
+      "within": {
+        "≤ 1 分钟": 0,
+        "≤ 1 小时": 0,
+        "≤ 15 分钟": 0,
+        "≤ 24 小时": 0,
+        "≤ 5 分钟": 0
+      }
+    },
+    "noleak_n": 26
+  },
+  "evidence_type": "synthetic_fixture",
+  "findings": {
+    "by_category": {
+      "cloud_aksk": 19,
+      "oauth_secret": 7
+    },
+    "by_kind": {
+      "app": 8,
+      "miniapp": 18
+    },
+    "by_severity": {
+      "critical": 19,
+      "high": 7
+    },
+    "high": 18,
+    "low": 0,
+    "mid": 8,
+    "paired": 25,
+    "total": 26
+  },
+  "generated_at": 1792569044.4919465,
+  "observed": {
+    "channels_error_only": 0,
+    "channels_ran": 7,
+    "channels_with_docs": 7,
+    "channels_with_findings": 7,
+    "docs_scanned": 8,
+    "kinds_ran": 2,
+    "rules_hit": 3
+  },
+  "precision": null,
+  "snapshot": "cm-demo-synthetic",
+  "window": {
+    "end": 1792569019.6290212,
+    "span_hours": 3.1055741839938694e-05,
+    "start": 1792569019.5172205,
+    "uptime_hours": null
+  }
+}

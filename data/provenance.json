@@ -1,0 +1,67 @@
+{
+  "export_scope": "Aggregate metrics and public channel identifiers; record-level samples, masks, hashes of individual findings, URLs, authors, text, configuration and research ideas excluded.",
+  "source_commit": "1b53efc1150f81ad610d58f25523136071c304c8",
+  "source_date": "2026-12-21",
+  "source_files": [
+    {
+      "path": "site/data/channels.json",
+      "sha256": "363e5a9bc4daf0bfd614b7aa112b64117350723308c38dcb47ff52fa612890e5"
+    },
+    {
+      "path": "site/data/stats.json",
+      "sha256": "1f94029addd6ba11b634ae7cd9a5da47d2c6044d0a58460bfc770fbcf42de897"
+    },
+    {
+      "path": "tangbo-web/data/site.json",
+      "sha256": "4b360e820e82d4993afa5d86e814f15a310b459aaec755f36cb3efcd41cff540"
+    },
+    {
+      "path": "README.md",
+      "sha256": "9e9743e9a5c18d97b43c850eb89d2b07579a8f0a53722ab7b744a2136a7dfed8"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "86a68bd2fb3a05b4068270a734943d1a62675546346928f8484e467fec0df357"
+    },
+    {
+      "path": "docs/ASSIGNMENT.md",
+      "sha256": "2da27ad04c301b9e451311f7923d5830d6808dc09faf58619b9ac109023d29a2"
+    },
+    {
+      "path": "docs/EVIDENCE.md",
+      "sha256": "f5ede628dbe59b5b701b4957a12437ec7befac022fdb6696802c61bf8cd691de"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "sha256": "31ef339d86999a0e4d4b402a8d73828f3b7b23b04ff7812e09bed4850a36a401"
+    },
+    {
+      "path": ".github/workflows/sync.yml",
+      "sha256": "9f62c891e158b0da136c1f9830e5f674e2d281b7b2597759c8a1f03bef649c99"
+    },
+    {
+      "path": "docs/evidence/longrun-D2/evidence.json",
+      "sha256": "098219858010cc9bcb33a2d282fe30966ff8eea38374bb664caab9a27678977d"
+    },
+    {
+      "path": "docs/evidence/longrun-D3/evidence.json",
+      "sha256": "2cec5e5509df646a8f6f5d552f1623b0c1b39ac379a3003cb496e5e978c3da36"
+    },
+    {
+      "path": "docs/evidence/cm-once/evidence.json",
+      "sha256": "6372710d94405154007b931e0c11aca309019c3e66809f899b41247380bb379d"
+    },
+    {
+      "path": "docs/evidence/mxy-once/evidence.json",
+      "sha256": "d31dc960a5457496b402a9a6044d1a33de60f7425754402f2a6e40fca6464847"
+    },
+    {
+      "path": "docs/evidence/cm-demo-synthetic/evidence.json",
+      "sha256": "b27130db60bb230dc7d3760a058a77d22867ff68de6ee00f107289f504f1c3cf"
+    },
+    {
+      "path": "docs/evidence/canary_results.json",
+      "sha256": "313dbd07398f41c647c431c186aaa5e9eed1f76f054c576df994712a5f6adfee"
+    }
+  ]
+}

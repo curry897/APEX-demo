@@ -1,0 +1,197 @@
+{
+  "canary": null,
+  "channel_status_by_type": {
+    "apidoc": {
+      "未运行": 1
+    },
+    "app": {
+      "未运行": 4
+    },
+    "blog": {
+      "有数据": 11
+    },
+    "ci_logs": {
+      "未运行": 3
+    },
+    "code_hosting": {
+      "未运行": 22
+    },
+    "dataset": {
+      "未运行": 5
+    },
+    "extension": {
+      "未运行": 6
+    },
+    "forum": {
+      "有数据": 14
+    },
+    "iac": {
+      "未运行": 5
+    },
+    "image": {
+      "未运行": 2
+    },
+    "mailing": {
+      "未运行": 4
+    },
+    "miniapp": {
+      "未运行": 6
+    },
+    "package": {
+      "未运行": 15
+    },
+    "paste": {
+      "有数据": 1,
+      "未运行": 4
+    },
+    "qa": {
+      "无新增": 3,
+      "有数据": 17
+    },
+    "search": {
+      "无新增": 8
+    },
+    "social": {
+      "有数据": 6
+    },
+    "wiki": {
+      "无新增": 3,
+      "有数据": 3,
+      "未运行": 1
+    }
+  },
+  "claimed": {
+    "channels": 144,
+    "kinds": 18,
+    "rules": 217
+  },
+  "delay": {
+    "backfill_n": 6,
+    "live": {
+      "max": null,
+      "min": null,
+      "n": 0,
+      "p50": null,
+      "p90": null,
+      "p95": null,
+      "within": {
+        "≤ 1 分钟": 0,
+        "≤ 1 小时": 0,
+        "≤ 15 分钟": 0,
+        "≤ 24 小时": 0,
+        "≤ 5 分钟": 0
+      }
+    },
+    "live_high": {
+      "max": null,
+      "min": null,
+      "n": 0,
+      "p50": null,
+      "p90": null,
+      "p95": null,
+      "within": {
+        "≤ 1 分钟": 0,
+        "≤ 1 小时": 0,
+        "≤ 15 分钟": 0,
+        "≤ 24 小时": 0,
+        "≤ 5 分钟": 0
+      }
+    },
+    "noleak_n": 0
+  },
+  "evidence_type": "historical_oneoff",
+  "findings": {
+    "by_category": {
+      "api_key": 3,
+      "db_password": 1,
+      "token": 2
+    },
+    "by_kind": {
+      "blog": 1,
+      "forum": 4,
+      "social": 1
+    },
+    "by_severity": {
+      "high": 1,
+      "medium": 5
+    },
+    "high": 1,
+    "low": 0,
+    "mid": 5,
+    "paired": 0,
+    "total": 6
+  },
+  "generated_at": 1792595744.5823169,
+  "observed": {
+    "channels_error_only": 0,
+    "channels_ran": 66,
+    "channels_with_docs": 52,
+    "channels_with_findings": 4,
+    "docs_scanned": 888,
+    "kinds_ran": 7,
+    "rules_hit": 4
+  },
+  "precision": {
+    "n": 6,
+    "tiers": {
+      "中低置信(<0.7)": {
+        "ci95": [
+          0.0,
+          0.48990002040399916
+        ],
+        "format_ci95": [
+          0.045586062644636216,
+          0.6993639475573634
+        ],
+        "format_precision": 0.25,
+        "fp": 3,
+        "n": 5,
+        "precision": 0.0,
+        "test": 1,
+        "tp": 0,
+        "unsure": 1
+      },
+      "全部抽样": {
+        "ci95": [
+          0.0,
+          0.48990002040399916
+        ],
+        "format_ci95": [
+          0.045586062644636216,
+          0.6993639475573634
+        ],
+        "format_precision": 0.25,
+        "fp": 3,
+        "n": 6,
+        "precision": 0.0,
+        "test": 1,
+        "tp": 0,
+        "unsure": 2
+      },
+      "高置信(≥0.7)": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "format_ci95": [
+          0.0,
+          0.0
+        ],
+        "format_precision": null,
+        "fp": 0,
+        "n": 1,
+        "precision": null,
+        "test": 0,
+        "tp": 0,
+        "unsure": 1
+      }
+    }
+  },
+  "snapshot": "mxy-once",
+  "window": {
+    "end": 1792594730.7868943,
+    "span_hours": 0.01917488475640615,
+    "start": 1792594661.7573092,
+    "uptime_hours": null
+  }
+}

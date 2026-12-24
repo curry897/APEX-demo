@@ -1,0 +1,162 @@
+{
+  "as_of_commit": "1b53efc1150f81ad610d58f25523136071c304c8",
+  "channel_categories": [
+    {
+      "count": 35,
+      "kind": "social",
+      "label": "社交媒体"
+    },
+    {
+      "count": 27,
+      "kind": "blog",
+      "label": "博客/知识共享"
+    },
+    {
+      "count": 23,
+      "kind": "forum",
+      "label": "论坛/社区"
+    },
+    {
+      "count": 22,
+      "kind": "code_hosting",
+      "label": "代码托管"
+    },
+    {
+      "count": 22,
+      "kind": "qa",
+      "label": "问答社区"
+    },
+    {
+      "count": 15,
+      "kind": "package",
+      "label": "软件包仓库"
+    },
+    {
+      "count": 10,
+      "kind": "wiki",
+      "label": "Wiki/文档"
+    },
+    {
+      "count": 8,
+      "kind": "search",
+      "label": "搜索引擎检索(无列表接口的平台)"
+    },
+    {
+      "count": 6,
+      "kind": "extension",
+      "label": "插件/扩展市场"
+    },
+    {
+      "count": 6,
+      "kind": "miniapp",
+      "label": "小程序/快应用"
+    },
+    {
+      "count": 5,
+      "kind": "dataset",
+      "label": "数据集/模型平台"
+    },
+    {
+      "count": 5,
+      "kind": "iac",
+      "label": "IaC/部署制品库"
+    },
+    {
+      "count": 5,
+      "kind": "paste",
+      "label": "代码片段/粘贴"
+    },
+    {
+      "count": 4,
+      "kind": "app",
+      "label": "App"
+    },
+    {
+      "count": 4,
+      "kind": "mailing",
+      "label": "邮件列表归档"
+    },
+    {
+      "count": 3,
+      "kind": "ci_logs",
+      "label": "CI/CD 构建日志"
+    },
+    {
+      "count": 2,
+      "kind": "image",
+      "label": "容器镜像"
+    },
+    {
+      "count": 1,
+      "kind": "apidoc",
+      "label": "API 文档平台"
+    }
+  ],
+  "channel_contributions": [
+    {
+      "channels": 40,
+      "github": "curry897"
+    },
+    {
+      "channels": 38,
+      "github": "cmchiman"
+    },
+    {
+      "channels": 125,
+      "github": "Irving235"
+    }
+  ],
+  "channel_types": 18,
+  "channels": 203,
+  "loaded_rules": 218,
+  "reportable_rules": 217,
+  "rule_categories": [
+    {
+      "count": 98,
+      "id": "api_key",
+      "name": "API 密钥"
+    },
+    {
+      "count": 47,
+      "id": "cloud_aksk",
+      "name": "云访问密钥"
+    },
+    {
+      "count": 20,
+      "id": "private_key",
+      "name": "私钥"
+    },
+    {
+      "count": 20,
+      "id": "db_password",
+      "name": "数据库口令"
+    },
+    {
+      "count": 17,
+      "id": "os_password",
+      "name": "系统与运维口令"
+    },
+    {
+      "count": 6,
+      "id": "oauth_secret",
+      "name": "OAuth 客户端密钥"
+    },
+    {
+      "count": 5,
+      "id": "webhook",
+      "name": "Webhook 凭据"
+    },
+    {
+      "count": 2,
+      "id": "token",
+      "name": "访问令牌"
+    },
+    {
+      "count": 2,
+      "id": "password",
+      "name": "通用口令"
+    }
+  ],
+  "rules_with_tests": 217,
+  "supporting_rules": 1
+}

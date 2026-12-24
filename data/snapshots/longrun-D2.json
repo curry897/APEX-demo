@@ -1,0 +1,160 @@
+{
+  "canary": null,
+  "channel_status_by_type": {
+    "apidoc": {
+      "有数据": 1
+    },
+    "app": {
+      "无新增": 1,
+      "未运行": 3
+    },
+    "blog": {
+      "有数据": 11
+    },
+    "ci_logs": {
+      "未运行": 3
+    },
+    "code_hosting": {
+      "无新增": 4,
+      "有数据": 16,
+      "未运行": 2
+    },
+    "dataset": {
+      "有数据": 5
+    },
+    "extension": {
+      "未运行": 6
+    },
+    "forum": {
+      "有数据": 14
+    },
+    "iac": {
+      "未运行": 5
+    },
+    "image": {
+      "有数据": 1,
+      "未运行": 1
+    },
+    "mailing": {
+      "有数据": 4
+    },
+    "miniapp": {
+      "未运行": 6
+    },
+    "package": {
+      "无新增": 1,
+      "有数据": 2,
+      "未运行": 12
+    },
+    "paste": {
+      "无新增": 2,
+      "有数据": 1,
+      "未运行": 2
+    },
+    "qa": {
+      "无新增": 19,
+      "有数据": 1
+    },
+    "search": {
+      "无新增": 8
+    },
+    "social": {
+      "有数据": 5,
+      "未运行": 1
+    },
+    "wiki": {
+      "有数据": 7
+    }
+  },
+  "claimed": {
+    "channels": 144,
+    "kinds": 18,
+    "rules": 217
+  },
+  "delay": {
+    "backfill_n": 169,
+    "live": {
+      "max": 29913.20710492134,
+      "min": 37.99049401283264,
+      "n": 947,
+      "p50": 158.25052189826965,
+      "p90": 342.0856339931488,
+      "p95": 718.9536790847778,
+      "within": {
+        "≤ 1 分钟": 25,
+        "≤ 1 小时": 934,
+        "≤ 15 分钟": 915,
+        "≤ 24 小时": 947,
+        "≤ 5 分钟": 827
+      }
+    },
+    "live_high": {
+      "max": 1707.2241549491882,
+      "min": 38.913772106170654,
+      "n": 106,
+      "p50": 163.6908359527588,
+      "p90": 306.07453298568726,
+      "p95": 347.6551957130432,
+      "within": {
+        "≤ 1 分钟": 12,
+        "≤ 1 小时": 106,
+        "≤ 15 分钟": 104,
+        "≤ 24 小时": 106,
+        "≤ 5 分钟": 95
+      }
+    },
+    "noleak_n": 53
+  },
+  "evidence_type": "historical_longrun",
+  "findings": {
+    "by_category": {
+      "api_key": 88,
+      "cloud_aksk": 43,
+      "db_password": 538,
+      "oauth_secret": 50,
+      "os_password": 263,
+      "private_key": 91,
+      "token": 93,
+      "webhook": 3
+    },
+    "by_kind": {
+      "blog": 5,
+      "code_hosting": 59,
+      "dataset": 78,
+      "forum": 5,
+      "image": 104,
+      "mailing": 1,
+      "package": 867,
+      "paste": 50
+    },
+    "by_severity": {
+      "critical": 450,
+      "high": 311,
+      "low": 251,
+      "medium": 157
+    },
+    "high": 164,
+    "low": 192,
+    "mid": 813,
+    "paired": 0,
+    "total": 1169
+  },
+  "generated_at": 1792568584.373547,
+  "observed": {
+    "channels_error_only": 0,
+    "channels_ran": 103,
+    "channels_with_docs": 68,
+    "channels_with_findings": 18,
+    "docs_scanned": 88971,
+    "kinds_ran": 14,
+    "rules_hit": 38
+  },
+  "precision": null,
+  "snapshot": "longrun-D2",
+  "window": {
+    "end": 1792524011.0740921,
+    "span_hours": 10.885929989483621,
+    "start": 1792484821.72613,
+    "uptime_hours": null
+  }
+}
