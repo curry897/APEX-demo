@@ -1,0 +1,41 @@
+{
+  "archived_on": "2026-12-24",
+  "pull_requests": {
+    "closed_unmerged": 0,
+    "merged": 65,
+    "merged_by_contributor": {
+      "Irving235": 20,
+      "cmchiman": 14,
+      "curry897": 31
+    },
+    "open": 1,
+    "total": 66
+  },
+  "source_files": [
+    {
+      "path": "github-metadata/pulls.json",
+      "sha256": "a63aaf558f606c2c28af3f381b3518b3429efc6b30d3075d16195e31c710ffd4"
+    },
+    {
+      "path": "github-metadata/actions-runs.json",
+      "sha256": "1aabcb8507c760d36ac7a982ff362794ec0fab7cf18ae5b052d003cb19a159eb"
+    }
+  ],
+  "workflow_runs": {
+    "by_workflow": {
+      "CI": {
+        "failure": 3,
+        "success": 214
+      },
+      "Sync generated docs": {
+        "failure": 13,
+        "success": 84
+      }
+    },
+    "outcomes": {
+      "failure": 16,
+      "success": 298
+    },
+    "total": 314
+  }
+}

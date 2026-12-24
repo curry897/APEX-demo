@@ -54,7 +54,7 @@ GitHub 受控合成 canary 共进行 10 次试验，成功发现 1 次，成功�
 | [cmchiman](https://github.com/cmchiman) | 软件包、制品、应用渠道及私钥/口令规则 | 38 |
 | [Irving235](https://github.com/Irving235) | 社区、知识共享、社交渠道及 API/OAuth 规则、展示和渠道扩展 | 125 |
 
-更多工作与验证流程见 [CONTRIBUTIONS.md](docs/CONTRIBUTIONS.md)。
+历史工程记录归档于 2026-12-24，共有 **65 个已合并 PR**、314 次 GitHub Actions 工作流运行记录，具体分工及验证流程见 [CONTRIBUTIONS.md](docs/CONTRIBUTIONS.md)。
 
 ## 数据与留痕
 
@@ -65,6 +65,7 @@ GitHub 受控合成 canary 共进行 10 次试验，成功发现 1 次，成功�
 | 早期运行快照 | 2026-10-21 D2；真实历史运行 | [JSON](data/snapshots/longrun-D2.json) |
 | 独立连通性试验 | CM、MXY 单次真实联网 | [CM](data/snapshots/cm-once.json) · [MXY](data/snapshots/mxy-once.json) |
 | 受控演示 | 离线合成样本与自有仓库 canary | [合成样本](data/snapshots/cm-demo-synthetic.json) · [Canary](data/canary.json) |
+| 工程活动留痕 | 原仓库 PR 合入与 CI 工作流聚合记录 | [JSON](data/development_history.json) |
 | 来源与完整性 | 原始提交、源文件校验值、公开数据校验值 | [来源](data/provenance.json) · [SHA-256](data/SHA256SUMS) |
 
 公开数据为原始证据的结构化聚合结果。全部时间戳以 UTC Unix 秒记录。统计定义、复核范围与局限详见 [证据说明](docs/EVIDENCE.md)。可运行 `python3 scripts/verify.py` 核对公开数据一致性及完整性；该校验同步配置于公开版 GitHub Actions。

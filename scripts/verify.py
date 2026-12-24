@@ -12,7 +12,7 @@ DATA = ROOT / 'data'
 SNAPSHOTS = {'longrun-D2': 'historical_longrun', 'longrun-D3': 'historical_longrun',
              'cm-once': 'historical_oneoff', 'mxy-once': 'historical_oneoff',
              'cm-demo-synthetic': 'synthetic_fixture'}
-FILES = {'capability.json', 'canary.json', 'channel_inventory.csv', 'provenance.json'} | {
+FILES = {'capability.json', 'canary.json', 'channel_inventory.csv', 'provenance.json', 'development_history.json'} | {
     f'snapshots/{name}.json' for name in SNAPSHOTS}
 
 
@@ -153,6 +153,25 @@ def verify_provenance(cap):
         require(len(row['sha256']) == 64 and all(c in '0123456789abcdef' for c in row['sha256']), 'Invalid source hash')
 
 
+def verify_development_history():
+    data = read('development_history.json')
+    keys(data, 'archived_on pull_requests workflow_runs source_files', 'development history')
+    prs = data['pull_requests']
+    keys(prs, 'total merged open closed_unmerged merged_by_contributor', 'pull requests')
+    require(prs['total'] == prs['merged'] + prs['open'] + prs['closed_unmerged'], 'PR total mismatch')
+    counts(prs['merged_by_contributor'], prs['merged'], 'merged PR contributions')
+    runs = data['workflow_runs']
+    keys(runs, 'total outcomes by_workflow', 'workflow runs')
+    counts(runs['outcomes'], runs['total'], 'workflow outcomes')
+    combined = collections.Counter()
+    for outcomes in runs['by_workflow'].values():
+        combined.update(outcomes)
+    require(dict(combined) == runs['outcomes'], 'Workflow breakdown mismatch')
+    for source in data['source_files']:
+        keys(source, 'path sha256', 'development metadata source')
+        require(len(source['sha256']) == 64 and all(c in '0123456789abcdef' for c in source['sha256']), 'Invalid development source hash')
+
+
 def manifest():
     return ''.join(f'{hashlib.sha256((DATA / name).read_bytes()).hexdigest()}  {name}\n' for name in sorted(FILES))
 
@@ -167,6 +186,7 @@ def main():
     snapshots = {name:verify_snapshot(name,kind) for name,kind in SNAPSHOTS.items()}
     verify_canary(snapshots['longrun-D3'])
     verify_provenance(cap)
+    verify_development_history()
     path = DATA/'SHA256SUMS'
     expected = manifest()
     if args.write_manifest:

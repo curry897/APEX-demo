@@ -29,7 +29,7 @@
 
 ## 来源核验
 
-[provenance.json](../data/provenance.json) 记录源提交与源文件字节的 SHA-256。源文件在团队的私有归档中，获授权复核者可以对照该提交与校验值，复核公开聚合值与原证据是否一致。[SHA256SUMS](../data/SHA256SUMS) 记录本公开版数据文件的 SHA-256，任何读者都可以核对下载文件有没有改变。
+[provenance.json](../data/provenance.json) 记录源提交与源文件字节的 SHA-256。源文件在团队的私有归档中，获授权复核者可以对照该提交与校验值，复核公开聚合值与原证据是否一致。[SHA256SUMS](../data/SHA256SUMS) 记录本公开版数据文件的 SHA-256，任何读者都可以核对下载文件有没有改变。工程贡献和历史工作流聚合记录另见 [development_history.json](../data/development_history.json)，其中记录了原 GitHub API 归档文件的校验值。
 
 在仓库根目录运行：
 

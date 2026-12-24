@@ -126,6 +126,7 @@ def review(d3):
 def dashboard(cap, d3):
     observed, found, live = d3['observed'], d3['findings'], d3['delay']['live']
     canary = load('canary.json')['summary']
+    dev = load('development_history.json')
     rows = []
     for name, label in [('longrun-D2','历史长跑'),('longrun-D3','历史长跑'),('cm-once','单次联网'),('mxy-once','单次联网'),('cm-demo-synthetic','合成样本')]:
         data = load(f'snapshots/{name}.json')
@@ -144,7 +145,7 @@ def dashboard(cap, d3):
 <section id="findings"><h2>实测发现及响应时效</h2><p class="lead">D3 历史运行中，系统扫描 {observed["docs_scanned"]:,} 篇文档并形成 {found["total"]:,} 条去重疑似发现。软件包仓库与代码托管来源的记录最多。</p>{chart('findings','D3 疑似凭据类别和来源分布')}</section>
 <section><h2>时延与人工复核</h2><p class="lead">时延采用监控启动后发布且含时间戳的发现。人工复核依据公开上下文进行，高置信层的疑似真实泄露比例高于中低置信层。</p><div class="grid">{chart('latency','新发布内容的发现时间分布')}{chart('review','两层各 50 条发现的人工复核结果')}</div><div class="note"><strong>受控 canary：</strong>{canary["n"]} 次试验中 {canary["found"]} 次成功发现，成功样本时延中位数 {canary["median"]:.2f} 秒。实验成功样本的时延仅适用于本次受控试验。</div></section>
 <section id="evidence"><h2>证据记录</h2><p class="lead">历史长跑、独立单次联网和合成样本分别保留原统计。快照可能重叠，数据不能直接求和。</p><div class="tablebox"><table><thead><tr><th>快照</th><th>性质</th><th>扫描文档</th><th>运行渠道</th><th>取得内容</th><th>疑似发现</th></tr></thead><tbody>{''.join(rows)}</tbody></table></div><p class="links"><a href="data/capability.json">能力清单 JSON</a><a href="data/channel_inventory.csv">203 渠道 CSV</a><a href="data/provenance.json">来源记录</a><a href="data/SHA256SUMS">完整性校验</a><a href="docs/EVIDENCE.md">统计口径与局限</a></p></section>
-<section><h2>团队贡献</h2><p>curry897 · 40 渠道，核心系统与证据；cmchiman · 38 渠道，制品、应用及口令规则；Irving235 · 125 渠道，社区生态、凭据规则与展示。<a href="docs/CONTRIBUTIONS.md">查看工程流程与分工</a></p></section></main><footer><div class="wrap">历史数据源固定于原始提交 1b53efc（2026-12-21）。公开数据保留聚合统计与来源校验值。疑似凭据不进行有效性验证。</div></footer></body></html>\n'''
+<section><h2>团队贡献</h2><p>curry897 · 40 渠道，核心系统与证据；cmchiman · 38 渠道，制品、应用及口令规则；Irving235 · 125 渠道，社区生态、凭据规则与展示。<a href="docs/CONTRIBUTIONS.md">查看工程流程与分工</a></p><p>原仓库历史活动：{dev["pull_requests"]["merged"]} 个已合并 PR · {dev["workflow_runs"]["total"]} 次 CI 与文档同步工作流运行 · <a href="data/development_history.json">工程留痕</a>。</p></section></main><footer><div class="wrap">历史数据源固定于原始提交 1b53efc（2026-12-21）。公开数据保留聚合统计与来源校验值。疑似凭据不进行有效性验证。</div></footer></body></html>\n'''
 
 
 def main():
