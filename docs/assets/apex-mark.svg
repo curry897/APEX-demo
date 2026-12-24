@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="APEX">
+  <defs><linearGradient id="apex" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#246666"/><stop offset="1" stop-color="#0b2934"/></linearGradient></defs>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#apex)" stroke="#519e97" stroke-width="2"/>
+  <path d="M17 48 29 16h6l12 32h-8l-2.8-8H27.8L25 48Zm13.4-15h3.2L32 27Z" fill="#8df6e1"/>
+</svg>

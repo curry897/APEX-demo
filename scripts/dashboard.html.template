@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="APEX 云上凭据泄露检测与响应系统，展示公开渠道覆盖、真实运行发现、检测时延与可追溯证据。">
+  <meta name="theme-color" content="#081522">
+  <title>APEX Demo · 云上凭据泄露检测与响应</title>
+  <link rel="icon" type="image/svg+xml" href="docs/assets/apex-mark.svg">
+  <link rel="stylesheet" href="docs/assets/showcase.css">
+  <script defer src="docs/assets/showcase.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳转至内容</a>
+  <header class="topbar"><div class="shell topbar-inner">
+    <a class="wordmark" href="#top" aria-label="APEX 首页"><span class="brand-mark" aria-hidden="true">A</span><span>APEX<small>DEMO</small></span></a>
+    <nav aria-label="页面导航"><a href="#capability">系统能力</a><a href="#findings">实测发现</a><a href="#evidence">数据证据</a><a href="#team">团队贡献</a></nav>
+    <a class="github-link" href="https://github.com/curry897/APEX-demo">GitHub <span aria-hidden="true">↗</span></a>
+  </div></header>
+  <main id="main">
+    <section id="top" class="hero"><div class="shell hero-grid">
+      <div class="hero-copy"><p class="eyebrow"><span class="indicator"></span> APEX · 公开成果与运行证据</p>
+        <h1>云上凭据泄露<span>自动化检测与响应</span></h1>
+        <p class="hero-intro">跨代码、软件制品、数据集和社区生态持续捕获公开内容，识别疑似凭据，通过去重脱敏、分级告警与处置证据形成检测响应闭环。</p>
+        <div class="hero-actions"><a class="button primary" href="#findings">查看实测发现 <span aria-hidden="true">↓</span></a><a class="button secondary" href="#evidence">浏览公开证据</a></div>
+        <div class="hero-note"><span>能力清单 2026-12-21</span><span>主运行快照 2026-10-21</span></div>
+      </div>
+      <aside class="signal-panel" aria-label="主运行快照疑似凭据统计"><div class="panel-top"><span>历史运行快照</span><span class="archive-tag"><i></i> 已归档</span></div><p class="signal-label">去重后的疑似凭据发现</p><strong class="signal-number">$findings</strong><div class="segmented" aria-label="高置信、中置信、低置信发现数量"><span class="high" style="width:$high_width"></span><span class="mid" style="width:$mid_width"></span><span class="low" style="width:$low_width"></span></div><div class="signal-legend"><div><i class="dot high"></i> 高置信 <b>$high</b></div><div><i class="dot mid"></i> 中置信 <b>$mid</b></div><div><i class="dot low"></i> 低置信 <b>$low</b></div></div><div class="signal-bottom"><div><span>有效运行时长</span><b>$uptime h</b></div><div><span>5 分钟内发现</span><b>$within_five</b></div></div><p class="fine">置信度来自检测系统；有效性未经验证。</p></aside>
+    </div></section>
+    <div class="shell"><div class="metric-grid">$metrics</div></div>
+    <section class="section shell" id="workflow"><div class="section-heading"><div><span class="kicker">DETECTION WORKFLOW</span><h2>从公开内容到可处置风险</h2></div><p>采集、检测与响应形成闭环，验证数据和统计记录沿流程留存。</p></div><div class="flow-grid"><article><span class="flow-symbol">◎</span><h3>多源采集</h3><p>代码托管、制品仓库、社区与其他公开来源</p></article><article><span class="flow-symbol">▤</span><h3>内容规范化</h3><p>统一内容、处理公开制品与多种文本形态</p></article><article><span class="flow-symbol">◇</span><h3>凭据检测</h3><p>覆盖云访问密钥、API 密钥、口令与私钥等</p></article><article><span class="flow-symbol">✓</span><h3>去重与响应</h3><p>脱敏、分级告警与处置指引</p></article><article><span class="flow-symbol">▥</span><h3>证据留存</h3><p>记录发现、时间戳、人工复核与聚合统计</p></article></div></section>
+    <section class="section shell" id="capability"><div class="section-heading"><div><span class="kicker">COVERAGE INVENTORY</span><h2>广覆盖、可扩展的检测能力</h2></div><p>公开能力清单覆盖 $channel_types 种渠道类型。注册能力与历史运行覆盖使用独立口径。</p></div>
+      <div class="two-col chart-grid"><figure class="chart"><img src="docs/assets/coverage.svg" width="820" height="425" alt="注册能力与历史运行覆盖"><figcaption>注册能力与历史运行覆盖｜2026 年 10 月与 12 月</figcaption></figure><article class="panel"><div class="panel-title"><div><h3>检测规则分类</h3><p>$rules 条可报告规则</p></div><span class="tag accent">$tested/$rules 测试覆盖记录</span></div><div class="bars rule-bars">$rule_bars</div></article></div>
+      <article class="panel catalog"><div class="panel-title"><div><h3>公开渠道图谱</h3><p>浏览各类型渠道，搜索具体渠道名称。</p></div><a class="button secondary compact" href="data/channel_inventory.csv" download>下载完整 CSV ↓</a></div><div class="catalog-grid"><div class="bars category-bars">$category_bars</div><div><div class="filter-controls"><label for="catalog-search" class="sr-only">搜索渠道</label><input id="catalog-search" type="search" placeholder="搜索渠道名称…" autocomplete="off"><label for="catalog-type" class="sr-only">渠道类型</label><select id="catalog-type"><option value="">全部类型</option>$options</select></div><div class="inventory-table"><table id="inventory"><thead><tr><th>渠道</th><th>类型</th></tr></thead><tbody>$inventory_rows</tbody></table></div><div class="table-footer"><span id="inventory-count" aria-live="polite">共 $channels 项渠道</span><button type="button" id="inventory-more" class="link-button" hidden>显示全部</button></div></div></div></article>
+    </section>
+    <section class="section shell" id="findings"><div class="section-heading"><div><span class="kicker">OBSERVED FINDINGS</span><h2>实测发现与检测时效</h2></div><p>基于 2026-10-21 主运行快照的 $scanned 篇累计扫描文档和 $findings 条去重疑似发现。</p></div>
+      <div class="insight-grid"><article class="insight"><span>制品生态暴露</span><strong>$package_share</strong><p>软件包仓库产生 $package_count 条疑似发现。</p></article><article class="insight"><span>口令类凭据</span><strong>$password_share</strong><p>数据库与系统口令合计 $password_count 条。</p></article><article class="insight"><span>高置信分层复核</span><strong>$review_rate</strong><p>明确结论中 $review_tp/$review_known 疑似真实泄露。</p></article></div>
+      <figure class="chart"><img src="docs/assets/findings.svg" width="950" height="620" alt="主运行快照的凭据类别和渠道类型分布"><figcaption>主运行快照｜凭据类别与渠道类型分布</figcaption></figure>
+      <div class="two-col chart-grid"><figure class="chart"><img src="docs/assets/latency.svg" width="820" height="440" alt="新发布内容的累计发现时间"><figcaption>新发布内容的累计发现时间</figcaption></figure><figure class="chart"><img src="docs/assets/review.svg" width="820" height="395" alt="人工分层复核结果"><figcaption>人工分层复核的疑似泄露、测试与未确定样本</figcaption></figure></div>
+      <div class="note-grid"><div><h3>时延口径</h3><p>$live_n 条监控启动后发布的发现进入时延统计；$backfill 条历史回填、$no_time 条时间缺失记录单列。</p></div><div><h3>受控 canary</h3><p>$canary_n 次试验中 $canary_found 次成功发现，成功样本时延 $canary_delay 秒。结果仅适用于本次受控试验。</p></div><div><h3>解读边界</h3><p>分布受采集范围和测试样本影响，复核基于公开上下文，未经凭据有效性验证。</p></div></div>
+    </section>
+    <section class="section shell" id="evidence"><div class="section-heading"><div><span class="kicker">EVIDENCE &amp; TRACEABILITY</span><h2>可追溯的公开证据</h2></div><p>原始快照、数据口径、源文件校验值及公共数据完整性校验共同构成证据链。</p></div>
+      <div class="evidence-links"><a href="data/capability.json"><span>能力清单</span><strong>注册表与规则分类</strong><small>JSON ↗</small></a><a href="data/provenance.json"><span>来源</span><strong>原始提交与源文件 SHA-256</strong><small>JSON ↗</small></a><a href="data/SHA256SUMS"><span>完整性</span><strong>公开数据校验清单</strong><small>SHA-256 ↗</small></a><a href="https://github.com/curry897/APEX-demo/blob/main/docs/EVIDENCE.md"><span>统计口径</span><strong>指标定义与复核边界</strong><small>证据说明 ↗</small></a></div>
+      <article class="panel"><div class="panel-title"><div><h3>运行证据档案</h3><p>历史长跑、单次联网和合成验证分别记录；快照可能重叠。</p></div><div class="filter-controls"><label for="evidence-filter" class="sr-only">证据性质</label><select id="evidence-filter"><option value="">全部证据</option><option value="historical_longrun">历史长跑</option><option value="historical_oneoff">单次联网</option><option value="synthetic_fixture">合成验证</option></select></div></div><div class="table-scroll"><table id="evidence-table"><thead><tr><th>快照</th><th>性质</th><th>扫描文档</th><th>运行渠道</th><th>取得内容</th><th>疑似发现</th></tr></thead><tbody>$evidence_rows</tbody></table></div><p class="fine">数据源提交 <code>$source_revision</code> · 公共数据依据固定原始证据聚合。</p></article>
+    </section>
+    <section class="section shell" id="team"><div class="section-heading"><div><span class="kicker">TEAM &amp; ENGINEERING</span><h2>共同构建的工作成果</h2></div><p>按渠道、检测规则、系统集成、运行与证据协同推进。</p></div><div class="people-grid">$contributors</div><div class="engineering-strip"><div><strong>$prs</strong><span>历史已合并 PR</span></div><div><strong>$runs</strong><span>自动化工程工作流运行</span></div><div><strong>$tested/$rules</strong><span>规则测试覆盖记录</span></div><a class="button secondary compact" href="https://github.com/curry897/APEX-demo/blob/main/docs/CONTRIBUTIONS.md">查看工程贡献</a></div></section>
+    <footer class="footer"><div class="shell footer-inner"><div class="footer-brand"><span class="brand-mark" aria-hidden="true">A</span><strong>APEX DEMO</strong></div><p>面向公开互联网资源的凭据监测与响应。公开展示数据均为脱敏后的聚合统计。</p><a href="https://github.com/curry897/APEX-demo">GitHub ↗</a></div></footer>
+  </main>
+</body></html>
